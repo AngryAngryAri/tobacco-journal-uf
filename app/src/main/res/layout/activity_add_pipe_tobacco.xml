@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Brand -->
+        <EditText
+            android:id="@+id/editBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_brand" />
+
+        <!-- Blend -->
+        <EditText
+            android:id="@+id/editBlend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_blend" />
+
+        <!-- Style -->
+        <EditText
+            android:id="@+id/editStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_style" />
+
+        <!-- Flavoring -->
+        <EditText
+            android:id="@+id/editFlavoring"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_flavoring" />
+
+        <!-- Cut -->
+        <EditText
+            android:id="@+id/editCut"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cut" />
+
+        <!-- Strength -->
+        <EditText
+            android:id="@+id/editStrength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_strength"
+            android:inputType="number" />
+
+        <!-- Pleasantness Spinner -->
+        <Spinner
+            android:id="@+id/spinnerPleasantness"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:prompt="@string/pleasantness_prompt"
+            android:layout_marginTop="8dp" />
+
+        <!-- Strength Spinner -->
+        <Spinner
+            android:id="@+id/spinnerStrength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:prompt="@string/strength_prompt"
+            android:layout_marginTop="8dp" />
+
+        <!-- Strains -->
+        <EditText
+            android:id="@+id/editStrains"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_strains" />
+
+        <!-- Image preview -->
+        <ImageView
+            android:id="@+id/imagePipeTobacco"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/button_pick_photo"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="12dp" />
+
+        <!-- Pick photo button -->
+        <Button
+            android:id="@+id/buttonPickPipePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_pick_photo" />
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/buttonSaveTobacco"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_save_tobacco"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:spacing="8dp">
+
+        <!-- Brand -->
+        <EditText
+            android:id="@+id/editCigarBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_brand" />
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/editCigarName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_name" />
+
+        <!-- Wrapper -->
+        <EditText
+            android:id="@+id/editCigarWrapper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_wrapper" />
+
+        <!-- Ring Gauge -->
+        <EditText
+            android:id="@+id/editCigarRingGauge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_ring_gauge"
+            android:inputType="number" />
+
+        <!-- Length -->
+        <EditText
+            android:id="@+id/editCigarLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_length"
+            android:inputType="numberDecimal" />
+
+        <!-- Strength Spinner -->
+        <Spinner
+            android:id="@+id/spinnerCigarStrength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:prompt="@string/cigar_strength_prompt" />
+
+        <!-- Rating -->
+        <EditText
+            android:id="@+id/editCigarRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_rating"
+            android:inputType="number" />
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/editCigarNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_cigar_notes"
+            android:inputType="textMultiLine"
+            android:minLines="3" />
+
+        <!-- Image preview -->
+        <ImageView
+            android:id="@+id/imageCigar"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/button_pick_photo"
+            android:background="@android:color/darker_gray" />
+
+        <!-- Pick photo button -->
+        <Button
+            android:id="@+id/buttonPickPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_pick_photo" />
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/buttonSaveCigar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_save_cigar" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ───── App Info ───── -->
+    <string name="app_name">Tobacco Journal</string>
+
+    <!-- ───── Prompts (Spinner Titles) ───── -->
+    <string name="pleasantness_prompt">Select Pleasantness</string>
+    <string name="strength_prompt">Select Strength</string>
+    <string name="cigar_strength_prompt">Select Cigar Strength</string>
+
+    <!-- ───── Options (Spinner Lists) ───── -->
+    <string-array name="pleasantness_options">
+        <item>1 - Disagreeable</item>
+        <item>2 - Bothersome</item>
+        <item>3 - Tolerable</item>
+        <item>4 - Enticing</item>
+        <item>5 - Splendid</item>
+    </string-array>
+
+    <string-array name="strength_options">
+        <item>1 - Elusive</item>
+        <item>2 - Subliminal</item>
+        <item>3 - Present</item>
+        <item>4 - Robust</item>
+        <item>5 - Heady</item>
+    </string-array>
+
+    <!-- Strength options for Cigars -->
+    <string-array name="cigar_strength_options">
+        <item>Light</item>
+        <item>Medium Light</item>
+        <item>Medium</item>
+        <item>Medium Full</item>
+        <item>Full</item>
+    </string-array>
+
+    <!-- ───── Labels (RecyclerView Items) ───── -->
+    <string name="label_brand">Brand</string>
+    <string name="label_blend">Blend</string>
+    <string name="label_style">Style</string>
+    <string name="label_flavoring">Flavoring</string>
+    <string name="label_cut">Cut</string>
+    <string name="label_strength">Strength</string>
+    <string name="label_pleasantness">Pleasantness</string>
+    <string name="label_evaluation">Evaluation</string>
+    <string name="label_strains">Strains</string>
+
+    <!-- ───── Hints (PipeTobacco Form Placeholders) ───── -->
+    <string name="hint_brand">Brand</string>
+    <string name="hint_blend">Blend</string>
+    <string name="hint_style">Style (English, Aromatic…)</string>
+    <string name="hint_flavoring">Flavoring</string>
+    <string name="hint_cut">Cut (Ribbon, Flake…)</string>
+    <string name="hint_strength">Strength (1–5)</string>
+    <string name="hint_strains">Strains (Virginia, Latakia…)</string>
+
+    <!-- ───── Hints (Cigar Form Placeholders) ───── -->
+    <string name="hint_cigar_brand">Cigar Brand</string>
+    <string name="hint_cigar_name">Cigar Name</string>
+    <string name="hint_cigar_wrapper">Wrapper Type (Maduro, Natural…)</string>
+    <string name="hint_cigar_ring_gauge">Ring Gauge</string>
+    <string name="hint_cigar_length">Length (inches)</string>
+    <string name="hint_cigar_rating">Rating (1–10)</string>
+    <string name="hint_cigar_notes">Notes (flavor, aroma, impressions…)</string>
+
+    <!-- ───── Buttons ───── -->
+    <string name="button_view_pipe_tobaccos">View Pipe Tobaccos</string>
+    <string name="button_add_pipe_tobacco">Add Pipe Tobacco</string>
+    <string name="button_save_tobacco">Save Tobacco</string>
+
+    <string name="button_pick_photo">Pick Photo</string>
+    <string name="button_save_cigar">Save Cigar</string>
+    <string name="button_add_cigar">Add Cigar</string>
+
+    <!-- ───── RoomNote Labels ───── -->
+    <string name="pleasantness_disagreeable">Disagreeable</string>
+    <string name="pleasantness_bothersome">Bothersome</string>
+    <string name="pleasantness_tolerable">Tolerable</string>
+    <string name="pleasantness_enticing">Enticing</string>
+    <string name="pleasantness_splendid">Splendid</string>
+
+    <string name="strength_elusive">Elusive</string>
+    <string name="strength_subliminal">Subliminal</string>
+    <string name="strength_present">Present</string>
+    <string name="strength_robust">Robust</string>
+    <string name="strength_heady">Heady</string>
+
+    <string name="unknown">Unknown</string>
+
+</resources>
+

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/textBrand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_brand"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textBlend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_blend" />
+
+    <TextView
+        android:id="@+id/textStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_style" />
+
+    <TextView
+        android:id="@+id/textFlavoring"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_flavoring" />
+
+    <TextView
+        android:id="@+id/textCut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_cut" />
+
+    <!-- Strength stars -->
+    <TextView
+        android:id="@+id/textStrength"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_strength" />
+
+    <!-- Pleasantness stars -->
+    <TextView
+        android:id="@+id/textRoomNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_pleasantness" />
+
+    <!-- Combined evaluation -->
+    <TextView
+        android:id="@+id/textEvaluation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_evaluation"
+        android:textStyle="italic"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textStrains"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_strains" />
+
+</LinearLayout>
